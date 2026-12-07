@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05 10:47 KST",
+  "generated_at": "2026-12-07 10:12 KST",
   "stops": 22845,
   "stops_in_seoul": 11223,
   "routes": 720,
   "route_stops_collected": true,
   "sha": {
     "seoul_bus_stops.csv": "1231c52efe882ec1",
-    "seoul_bus_routes.csv": "71b18fcd8a325c31",
+    "seoul_bus_routes.csv": "43acb4f4397a8602",
     "seoul_subway_stations.csv": "16481f5ae413ddef"
   },
   "subway_stations": 799,
