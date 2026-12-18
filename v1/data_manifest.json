@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18 07:57 KST",
+  "generated_at": "2026-12-19 07:51 KST",
   "stops": 22852,
   "stops_in_seoul": 11223,
   "routes": 720,
   "route_stops_collected": true,
   "sha": {
-    "seoul_bus_stops.csv": "3d9f75d0aa06fbd3",
-    "seoul_bus_routes.csv": "fb44d1f9ffa91b6c",
+    "seoul_bus_stops.csv": "27c211c59503a102",
+    "seoul_bus_routes.csv": "34132ac025db7a02",
     "seoul_subway_stations.csv": "16481f5ae413ddef"
   },
   "subway_stations": 799,
-  "stops_with_toward": 22280,
+  "stops_with_toward": 22279,
   "schema": 1,
   "routes_scanned": 1355
 }
